@@ -1,0 +1,648 @@
+[
+  {
+    "day": "01",
+    "title": "AWS Introduction + Account Setup + Billing Alerts",
+    "category": "Foundations",
+    "estimated_time": "1 hour",
+    "tasks": [
+      "Create the AWS account or verify access to the existing account.",
+      "Turn on billing alerts and explore the billing dashboard.",
+      "Write down the account nickname, region choice, and emergency recovery steps."
+    ],
+    "deliverables": [
+      "Billing alerts enabled",
+      "Primary region chosen and documented",
+      "Recovery notes saved in the repo"
+    ],
+    "next_day": "Day 02 \u2014 IAM"
+  },
+  {
+    "day": "02",
+    "title": "IAM \u2014 Roles, Groups, MFA, API Keys",
+    "category": "Security",
+    "estimated_time": "1 hour",
+    "tasks": [
+      "Create or review IAM users, groups, and roles for your workflow.",
+      "Enable MFA for any human account that can sign in.",
+      "Create only the API keys you truly need and store them securely."
+    ],
+    "deliverables": [
+      "MFA enabled",
+      "Least-privilege policy draft written",
+      "Role vs user use-cases documented"
+    ],
+    "next_day": "Day 03 \u2014 EC2"
+  },
+  {
+    "day": "03",
+    "title": "EC2 \u2014 Instances, Security Groups, Key Pairs",
+    "category": "Compute",
+    "estimated_time": "1 hour",
+    "tasks": [
+      "Launch a small EC2 instance in your chosen region.",
+      "Connect with SSH and verify the instance is reachable.",
+      "Install a simple benchmark dependency or package and run a test script."
+    ],
+    "deliverables": [
+      "EC2 instance running",
+      "SSH connection verified",
+      "Basic benchmark or test output captured"
+    ],
+    "next_day": "Day 04 \u2014 VPC"
+  },
+  {
+    "day": "04",
+    "title": "VPC \u2014 Subnets, Route Tables, Internet Gateway",
+    "category": "Networking",
+    "estimated_time": "1 hour",
+    "tasks": [
+      "Create a VPC with public and private subnets.",
+      "Attach an internet gateway and configure route tables.",
+      "Place one workload in the private subnet and confirm the routing plan."
+    ],
+    "deliverables": [
+      "VPC with public/private subnets",
+      "Routing diagram or notes recorded",
+      "Connectivity validated"
+    ],
+    "next_day": "Day 05 \u2014 AWS Security"
+  },
+  {
+    "day": "05",
+    "title": "AWS Security \u2014 ACLs, Least Privilege, CloudTrail",
+    "category": "Security",
+    "estimated_time": "1 hour",
+    "tasks": [
+      "Review security groups and network ACLs.",
+      "Enable CloudTrail or verify it is already recording events.",
+      "Apply least-privilege permissions to the roles you use."
+    ],
+    "deliverables": [
+      "CloudTrail enabled",
+      "Security group rules tightened",
+      "Least-privilege notes saved"
+    ],
+    "next_day": "Day 06 \u2014 S3"
+  },
+  {
+    "day": "06",
+    "title": "S3 \u2014 Buckets, Naming, Versioning, Lifecycle",
+    "category": "Storage",
+    "estimated_time": "1 hour",
+    "tasks": [
+      "Create one S3 bucket with a safe naming convention.",
+      "Enable versioning and upload a test object.",
+      "Add a lifecycle rule for old objects or backups."
+    ],
+    "deliverables": [
+      "Bucket created",
+      "Versioning enabled",
+      "Lifecycle rule configured"
+    ],
+    "next_day": "Day 07 \u2014 AWS CLI + SDK"
+  },
+  {
+    "day": "07",
+    "title": "AWS CLI + SDK \u2014 Automate Everything",
+    "category": "Tooling",
+    "estimated_time": "1 hour",
+    "tasks": [
+      "Configure the AWS CLI profile you will use for the repo.",
+      "Write one small script with the official SDK or CLI.",
+      "Use the script to create, inspect, or clean up a resource."
+    ],
+    "deliverables": [
+      "CLI profile working",
+      "One automation script committed",
+      "Script run output captured"
+    ],
+    "next_day": "Day 08 \u2014 EC2 Advanced"
+  },
+  {
+    "day": "08",
+    "title": "EC2 Advanced \u2014 Tagging, Reserved Instances, Elastic IPs",
+    "category": "Compute",
+    "estimated_time": "1 hour",
+    "tasks": [
+      "Apply tags to every resource used so far.",
+      "Document when reserved instances or on-demand pricing make sense.",
+      "Review Elastic IP usage and clean up anything unnecessary."
+    ],
+    "deliverables": [
+      "Tagging convention written",
+      "EC2 cost notes captured",
+      "Unneeded Elastic IPs removed"
+    ],
+    "next_day": "Day 09 \u2014 ELB"
+  },
+  {
+    "day": "09",
+    "title": "ELB \u2014 SSL Termination, Pre-warming, Load Balancing",
+    "category": "Networking",
+    "estimated_time": "1 hour",
+    "tasks": [
+      "Create an ELB or ALB and register targets.",
+      "Terminate SSL at the load balancer.",
+      "Check health checks and note any scaling or warm-up concerns."
+    ],
+    "deliverables": [
+      "Load balancer routing traffic",
+      "SSL termination verified",
+      "Health check status documented"
+    ],
+    "next_day": "Day 10 \u2014 RDS"
+  },
+  {
+    "day": "10",
+    "title": "RDS \u2014 Setup, Event Subscriptions, Failover",
+    "category": "Database",
+    "estimated_time": "1 hour",
+    "tasks": [
+      "Launch an RDS instance or review an existing one.",
+      "Enable backups and multi-AZ if appropriate.",
+      "Create an event subscription for failover or maintenance alerts."
+    ],
+    "deliverables": [
+      "RDS configured",
+      "Backup/failover plan documented",
+      "Event subscription active"
+    ],
+    "next_day": "Day 11 \u2014 ElastiCache"
+  },
+  {
+    "day": "11",
+    "title": "ElastiCache \u2014 Configuration Endpoints, Latency Optimization",
+    "category": "Database",
+    "estimated_time": "45 minutes",
+    "tasks": [
+      "Create or review a Redis or Memcached cluster.",
+      "Connect the application to the configuration endpoint.",
+      "Benchmark latency before and after caching."
+    ],
+    "deliverables": [
+      "Cache cluster reachable",
+      "Application points to config endpoint",
+      "Latency comparison saved"
+    ],
+    "next_day": "Day 12 \u2014 CloudWatch"
+  },
+  {
+    "day": "12",
+    "title": "CloudWatch \u2014 Metrics, Alarms, Custom Metrics",
+    "category": "Monitoring",
+    "estimated_time": "1 hour",
+    "tasks": [
+      "Create a dashboard for the resources you care about.",
+      "Add alarms for important thresholds.",
+      "Publish one custom metric from a script or app."
+    ],
+    "deliverables": [
+      "Dashboard created",
+      "At least one alarm firing or testable",
+      "Custom metric published"
+    ],
+    "next_day": "Day 13 \u2014 Route53"
+  },
+  {
+    "day": "13",
+    "title": "Route53 \u2014 DNS, ALIAS Records, Health Checks",
+    "category": "Networking",
+    "estimated_time": "45 minutes",
+    "tasks": [
+      "Create or review a hosted zone.",
+      "Add an ALIAS record for an AWS resource.",
+      "Configure a health check or failover rule."
+    ],
+    "deliverables": [
+      "DNS record resolves",
+      "ALIAS record documented",
+      "Health check configured"
+    ],
+    "next_day": "Day 14 \u2014 Autoscaling"
+  },
+  {
+    "day": "14",
+    "title": "Autoscaling \u2014 Policies, Health Checks, AZ Config",
+    "category": "Compute",
+    "estimated_time": "1 hour",
+    "tasks": [
+      "Create an Auto Scaling group or inspect an existing one.",
+      "Add a scaling policy tied to a sensible metric.",
+      "Verify health checks and AZ distribution."
+    ],
+    "deliverables": [
+      "Auto Scaling group created",
+      "Scale-out or scale-in tested",
+      "AZ behavior validated"
+    ],
+    "next_day": "Day 15 \u2014 CloudFormation"
+  },
+  {
+    "day": "15",
+    "title": "CloudFormation \u2014 IaC, Stacks, Templates",
+    "category": "Infrastructure as Code",
+    "estimated_time": "1.5 hours",
+    "tasks": [
+      "Write one CloudFormation template for a small stack.",
+      "Deploy the stack and verify outputs.",
+      "Update the stack and observe the change set or rollback behavior."
+    ],
+    "deliverables": [
+      "Template committed",
+      "Stack deployed successfully",
+      "Update or rollback tested"
+    ],
+    "next_day": "Day 16 \u2014 CodeCommit"
+  },
+  {
+    "day": "16",
+    "title": "CodeCommit \u2014 Managed Git Repositories",
+    "category": "CI/CD",
+    "estimated_time": "45 minutes",
+    "tasks": [
+      "Create a CodeCommit repository or document why you are not using one.",
+      "Push code into the repo.",
+      "Set up access controls and a basic notification or trigger."
+    ],
+    "deliverables": [
+      "Repo created",
+      "Code pushed successfully",
+      "Access control noted"
+    ],
+    "next_day": "Day 17 \u2014 CodePipeline"
+  },
+  {
+    "day": "17",
+    "title": "CodePipeline \u2014 End to End CI/CD Pipelines",
+    "category": "CI/CD",
+    "estimated_time": "1.5 hours",
+    "tasks": [
+      "Create a pipeline with source, build, and deploy stages.",
+      "Connect the pipeline to your repository.",
+      "Verify a commit moves through the whole pipeline."
+    ],
+    "deliverables": [
+      "Pipeline active",
+      "Source-to-deploy flow works",
+      "Execution screenshot or notes saved"
+    ],
+    "next_day": "Day 18 \u2014 CodeBuild"
+  },
+  {
+    "day": "18",
+    "title": "CodeBuild \u2014 Build Projects, Specs",
+    "category": "CI/CD",
+    "estimated_time": "1 hour",
+    "tasks": [
+      "Create a CodeBuild project.",
+      "Write a buildspec file with at least one test step.",
+      "Store build artifacts or logs in a predictable place."
+    ],
+    "deliverables": [
+      "Build project running",
+      "buildspec committed",
+      "Tests or artifact output visible"
+    ],
+    "next_day": "Day 19 \u2014 CodeDeploy"
+  },
+  {
+    "day": "19",
+    "title": "CodeDeploy \u2014 Blue/Green Deployment",
+    "category": "CI/CD",
+    "estimated_time": "1 hour",
+    "tasks": [
+      "Configure a deployment group.",
+      "Test a blue/green or rolling deployment strategy.",
+      "Verify rollback behavior for a failed deploy."
+    ],
+    "deliverables": [
+      "Deployment group configured",
+      "Deployment succeeds",
+      "Rollback path confirmed"
+    ],
+    "next_day": "Day 20 \u2014 ECR"
+  },
+  {
+    "day": "20",
+    "title": "ECR \u2014 Container Registry, Docker Images",
+    "category": "Containers",
+    "estimated_time": "1 hour",
+    "tasks": [
+      "Create an ECR repository.",
+      "Build and push a Docker image.",
+      "Turn on image scanning or lifecycle cleanup."
+    ],
+    "deliverables": [
+      "Image pushed to ECR",
+      "Pull test succeeds",
+      "Lifecycle or scanning configured"
+    ],
+    "next_day": "Day 21 \u2014 ECS"
+  },
+  {
+    "day": "21",
+    "title": "ECS \u2014 Container Orchestration, Fargate",
+    "category": "Containers",
+    "estimated_time": "1.5 hours",
+    "tasks": [
+      "Define a task definition and service.",
+      "Deploy the service on Fargate.",
+      "Attach the service to a load balancer if needed."
+    ],
+    "deliverables": [
+      "Service running on ECS",
+      "Task is healthy",
+      "Traffic flow verified"
+    ],
+    "next_day": "Day 22 \u2014 EKS"
+  },
+  {
+    "day": "22",
+    "title": "EKS \u2014 Kubernetes Orchestration",
+    "category": "Containers",
+    "estimated_time": "1.5 hours",
+    "tasks": [
+      "Create or review an EKS cluster.",
+      "Deploy a simple Kubernetes manifest.",
+      "Document the differences between ECS and EKS for your use case."
+    ],
+    "deliverables": [
+      "Cluster reachable with kubectl",
+      "Workload deployed",
+      "ECS vs EKS notes written"
+    ],
+    "next_day": "Day 23 \u2014 Lambda + EventBridge"
+  },
+  {
+    "day": "23",
+    "title": "Lambda + EventBridge \u2014 Serverless",
+    "category": "Serverless",
+    "estimated_time": "1 hour",
+    "tasks": [
+      "Create a Lambda function.",
+      "Trigger it from an EventBridge rule or schedule.",
+      "Log the function output and confirm the trigger works."
+    ],
+    "deliverables": [
+      "Lambda deployed",
+      "Event trigger works",
+      "Logs captured"
+    ],
+    "next_day": "Day 24 \u2014 CloudFront"
+  },
+  {
+    "day": "24",
+    "title": "CloudFront \u2014 CDN, S3 Delivery, Edge Caching",
+    "category": "Networking",
+    "estimated_time": "1 hour",
+    "tasks": [
+      "Create a CloudFront distribution for an S3 origin.",
+      "Check cache behavior and SSL settings.",
+      "Measure response time from at least one region or device."
+    ],
+    "deliverables": [
+      "Distribution deployed",
+      "S3 origin works",
+      "Cache behavior documented"
+    ],
+    "next_day": "Day 25 \u2014 Terraform"
+  },
+  {
+    "day": "25",
+    "title": "Terraform \u2014 Infrastructure as Code, State, Modules",
+    "category": "Infrastructure as Code",
+    "estimated_time": "1.5 hours",
+    "tasks": [
+      "Write Terraform for at least one simple resource group.",
+      "Run plan and apply.",
+      "Store or document how state is managed."
+    ],
+    "deliverables": [
+      "Terraform config committed",
+      "Plan/apply succeed",
+      "State handling documented"
+    ],
+    "next_day": "Day 26 \u2014 CloudTrail + Config"
+  },
+  {
+    "day": "26",
+    "title": "CloudTrail + Config \u2014 Auditing, Compliance, Drift Detection",
+    "category": "Security",
+    "estimated_time": "1 hour",
+    "tasks": [
+      "Enable CloudTrail or confirm it is collecting all important actions.",
+      "Add at least one AWS Config rule.",
+      "Note one example of a drift or compliance alert."
+    ],
+    "deliverables": [
+      "Audit trail active",
+      "Config rule active",
+      "Drift/compliance note saved"
+    ],
+    "next_day": "Day 27 \u2014 Cost Optimization"
+  },
+  {
+    "day": "27",
+    "title": "Cost Optimization \u2014 Billing, Tags, Savings Plans",
+    "category": "Cost",
+    "estimated_time": "1 hour",
+    "tasks": [
+      "Review the billing dashboard and Cost Explorer.",
+      "Check tags and resource ownership.",
+      "Identify one realistic cost reduction opportunity."
+    ],
+    "deliverables": [
+      "Cost review written",
+      "Tagging coverage checked",
+      "One savings action identified"
+    ],
+    "next_day": "Day 28 \u2014 Security Governance"
+  },
+  {
+    "day": "28",
+    "title": "Security Governance \u2014 KMS, GuardDuty, Security Hub",
+    "category": "Security",
+    "estimated_time": "1.5 hours",
+    "tasks": [
+      "Enable GuardDuty or verify it is already active.",
+      "Review Security Hub and at least one finding.",
+      "Use KMS or ACM where encryption or certificates are needed."
+    ],
+    "deliverables": [
+      "GuardDuty active",
+      "Security Hub reviewed",
+      "KMS/ACM usage documented"
+    ],
+    "next_day": "Day 29 \u2014 Multi-Account Governance"
+  },
+  {
+    "day": "29",
+    "title": "Multi-Account Governance + Advanced Deployment Patterns",
+    "category": "Governance",
+    "estimated_time": "1.5 hours",
+    "tasks": [
+      "Sketch an AWS Organizations structure.",
+      "Define at least one service control policy or account boundary.",
+      "Write down an advanced deployment pattern you would use next."
+    ],
+    "deliverables": [
+      "Account structure documented",
+      "Governance boundary explained",
+      "Deployment pattern note saved"
+    ],
+    "next_day": "Day 30 \u2014 Container CI/CD + Senior Review"
+  },
+  {
+    "day": "30",
+    "title": "Container CI/CD Pipelines + Senior Infrastructure Review",
+    "category": "Advanced",
+    "estimated_time": "2 hours",
+    "tasks": [
+      "Sketch or build the container CI/CD path from commit to deploy.",
+      "Review reliability, security, and cost across the repo.",
+      "Write the cleanup tasks that remain after day 30."
+    ],
+    "deliverables": [
+      "End-to-end pipeline documented",
+      "Senior review completed",
+      "Backlog of next steps captured"
+    ],
+    "next_day": "AI Extension Day 1"
+  },
+  {
+    "day": "AI-01",
+    "title": "GPU Instances \u2014 p3, p4, g4, g5 Families",
+    "category": "AI Compute",
+    "estimated_time": "1 hour",
+    "tasks": [
+      "Compare common GPU instance families and their use cases.",
+      "Note which workloads need training throughput versus inference latency.",
+      "Write down one cost-risk tradeoff for GPU usage."
+    ],
+    "deliverables": [
+      "GPU family notes written",
+      "Use-case comparison complete",
+      "Cost tradeoff captured"
+    ],
+    "next_day": "AI Extension Day 2"
+  },
+  {
+    "day": "AI-02",
+    "title": "SageMaker \u2014 Training, Endpoints, Pipelines",
+    "category": "AI/ML",
+    "estimated_time": "1 hour",
+    "tasks": [
+      "Review training jobs, endpoints, and pipelines.",
+      "Map how data, model artifacts, and deployment flow together.",
+      "Document one simple MLOps workflow."
+    ],
+    "deliverables": [
+      "SageMaker workflow notes written",
+      "Training vs endpoint roles explained",
+      "Simple pipeline sketch saved"
+    ],
+    "next_day": "AI Extension Day 3"
+  },
+  {
+    "day": "AI-03",
+    "title": "S3 for AI \u2014 Datasets, Models, Versioning",
+    "category": "AI Storage",
+    "estimated_time": "45 minutes",
+    "tasks": [
+      "Organize a bucket layout for datasets, checkpoints, and models.",
+      "Enable versioning or lifecycle rules where useful.",
+      "Write naming rules for ML artifacts."
+    ],
+    "deliverables": [
+      "Bucket layout documented",
+      "Versioning or lifecycle configured",
+      "Artifact naming rules written"
+    ],
+    "next_day": "AI Extension Day 4"
+  },
+  {
+    "day": "AI-04",
+    "title": "Spot Instances for Cost-Efficient Training",
+    "category": "AI Cost",
+    "estimated_time": "45 minutes",
+    "tasks": [
+      "Review when Spot Instances make sense for training.",
+      "Write a fallback strategy for interruptions.",
+      "Document the jobs that should never use Spot."
+    ],
+    "deliverables": [
+      "Spot strategy written",
+      "Fallback plan documented",
+      "No-Spot workload list saved"
+    ],
+    "next_day": "AI Extension Day 5"
+  },
+  {
+    "day": "AI-05",
+    "title": "AWS Batch \u2014 Training Job Orchestration",
+    "category": "AI Compute",
+    "estimated_time": "1 hour",
+    "tasks": [
+      "Review AWS Batch concepts and job queues.",
+      "Map one training job to Batch.",
+      "Document how logs and outputs should be stored."
+    ],
+    "deliverables": [
+      "Batch concepts summarized",
+      "One job flow mapped",
+      "Logs/output plan documented"
+    ],
+    "next_day": "AI Extension Day 6"
+  },
+  {
+    "day": "AI-06",
+    "title": "EFS \u2014 Shared Storage for Distributed Training",
+    "category": "AI Storage",
+    "estimated_time": "45 minutes",
+    "tasks": [
+      "Review EFS use cases for multi-node training.",
+      "Note when EFS is better than S3 or local disks.",
+      "Sketch a shared storage architecture."
+    ],
+    "deliverables": [
+      "Storage comparison written",
+      "Shared storage architecture sketched",
+      "EFS use-case notes saved"
+    ],
+    "next_day": "AI Extension Day 7"
+  },
+  {
+    "day": "AI-07",
+    "title": "Cost Optimization for GPU Workloads",
+    "category": "AI Cost",
+    "estimated_time": "45 minutes",
+    "tasks": [
+      "Estimate which part of the pipeline consumes the most money.",
+      "Add tags or budgets for GPU projects.",
+      "Write one optimization idea for the next month."
+    ],
+    "deliverables": [
+      "GPU cost notes written",
+      "Budget/tagging idea captured",
+      "One optimization task listed"
+    ],
+    "next_day": "AI Extension Day 8"
+  },
+  {
+    "day": "AI-08",
+    "title": "MLOps on AWS \u2014 Full Pipeline",
+    "category": "AI/ML",
+    "estimated_time": "1.5 hours",
+    "tasks": [
+      "Sketch the full MLOps path from data ingestion to deployment.",
+      "Identify where CI/CD, model registry, and monitoring fit.",
+      "Write the next build step that turns the sketch into a project."
+    ],
+    "deliverables": [
+      "MLOps architecture drafted",
+      "Pipeline components mapped",
+      "Next build step recorded"
+    ],
+    "next_day": "End"
+  }
+]
